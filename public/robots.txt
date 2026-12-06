@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vex-skills.kayanshah.com/sitemap.xml
